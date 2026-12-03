@@ -1,0 +1,114 @@
+{
+  "bookName": "英语",
+  "updatedAt": "2026-12-03T13:38:20.405Z",
+  "items": [
+    {
+      "category": "高考读后续写",
+      "word": "❄️🚆🪟 ➔ 😌💭🎄",
+      "phonetic": "骨架：Doing A, S + did B, doing C（逗号微停顿）",
+      "meaning": "Watching snowflakes dance past the train window, Emily finally relaxed, knowing her Christmas was saved.",
+      "phrases": [
+        "零件：snowflake / dance / relax / save | 替换：Hearing the bell ring, we rushed out of the classroom, chatting excitedly."
+      ]
+    },
+    {
+      "category": "高考读后续写",
+      "word": "[感激的泪水 / 涌上眼眶]",
+      "phonetic": "骨架：抽象情绪名词 + well up in...（一口气连读）",
+      "meaning": "Tears of gratitude welled up in her eyes.",
+      "phrases": [
+        "零件：gratitude / well up | 替换：A wave of panic swept over her. / Anger boiled up inside him."
+      ]
+    },
+    {
+      "category": "高考读后续写",
+      "word": "🌃⬇️ ➔ 😱⚡",
+      "phonetic": "骨架：As + 时间推移, 情绪 + set in（无灵主语）",
+      "meaning": "As night fell, panic set in.",
+      "phrases": [
+        "零件：fall / panic / set in | 替换：As darkness closed in, silence fell over the forest."
+      ]
+    },
+    {
+      "category": "高考读后续写",
+      "word": "🚗❄️ ➔ 🛠️🏡",
+      "phonetic": "骨架：have sth. done（使役动作链，重读 towed）",
+      "meaning": "As for the car, Daniel promised to have it towed to their backyard until Emily came back.",
+      "phrases": [
+        "零件：promise / tow / backyard | 替换：Before the trip, I need to have my bike repaired."
+      ]
+    },
+    {
+      "category": "高考读后续写",
+      "word": "[暴风雪教会敬畏预警 / 陌生人善意温暖旅程]",
+      "phonetic": "骨架：无灵主语双句升华（前半句结尾微停顿上扬）",
+      "meaning": "The storm had taught her to respect winter warnings, and strangers' kindness had warmed her whole journey.",
+      "phrases": [
+        "零件：respect / warning / kindness / warm | 替换：The failure taught me to stay humble, and his encouragement lit up my confidence."
+      ]
+    },
+    {
+      "category": "高考应用文",
+      "word": "[睡眠排第三 / 不是不重要 / 而是最灵活]",
+      "phonetic": "骨架：not because..., but because...（停顿转折）",
+      "meaning": "Sleep ranks third — not because it is unimportant, but because it is the most flexible.",
+      "phrases": [
+        "零件：rank / unimportant / flexible | 替换：I prefer reading alone — not because I dislike discussion, but because it deepens my thinking."
+      ]
+    },
+    {
+      "category": "高考应用文",
+      "word": "[简而言之 / 社交打开世界 / 学习磨砺思维 / 睡眠让人准备好]",
+      "phonetic": "骨架：A opens..., B sharpens..., C keeps...（三连排比）",
+      "meaning": "In short, socializing opens the world, study sharpens the mind, and sleep keeps us ready.",
+      "phrases": [
+        "零件：socialize / sharpen / ready | 替换：In short, travel broadens our horizons, reading enriches our souls, and sports keep us energetic."
+      ]
+    },
+    {
+      "category": "高考应用文",
+      "word": "[与不同人交流合作 / 交换想法 / 建立有意义的联系]",
+      "phonetic": "骨架：Doing A and B lets us + 动词并列",
+      "meaning": "Communicating and cooperating with different people lets us exchange ideas and build meaningful connections.",
+      "phrases": [
+        "零件：cooperate / exchange / connection | 替换：Listening and responding patiently helps us resolve conflicts and build mutual trust."
+      ]
+    },
+    {
+      "category": "高考真题熟词激活",
+      "word": "[离开小镇后 / 才意识到有多爱它]",
+      "phonetic": "骨架：It took doing sth. to realize...（强调句型）",
+      "meaning": "It took leaving our small town to realize how much we actually loved it.",
+      "phrases": [
+        "零件：leave / realize / actually | 替换：It took failing the exam to realize how crucial daily review actually is."
+      ]
+    },
+    {
+      "category": "高考真题熟词激活",
+      "word": "[欣赏美 / 开阔思维的理想方式]",
+      "phonetic": "骨架：Doing sth. is an ideal way to...（动名词主语）",
+      "meaning": "Admiring beauty is an ideal way to broaden our minds.",
+      "phrases": [
+        "零件：admire / ideal / broaden | 替换：Exploring different cultures is an effective way to broaden our horizons."
+      ]
+    },
+    {
+      "category": "高考真题熟词激活",
+      "word": "[预测未来风险 / 提前采取预防措施]",
+      "phonetic": "骨架：By doing..., S + can + 动词短语（停顿后接主句）",
+      "meaning": "By predicting future risks, we can take preventive measures in time.",
+      "phrases": [
+        "零件：predict / preventive / measure | 替换：By spotting early warning signs, we can take effective measures before things get worse."
+      ]
+    },
+    {
+      "category": "高考真题熟词激活",
+      "word": "[本身无害 / 与污染物反应 / 形成臭氧]",
+      "phonetic": "骨架：Adj. by itself, S + V...（形容词短语前置停顿）",
+      "meaning": "Harmless by itself, isoprene interacts rapidly with polluting gases to form ozone.",
+      "phrases": [
+        "零件：harmless / interact / rapidly | 替换：Simple by itself, this daily habit combines with persistence to produce remarkable progress."
+      ]
+    }
+  ]
+}
